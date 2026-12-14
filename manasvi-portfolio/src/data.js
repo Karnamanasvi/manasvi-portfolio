@@ -14,8 +14,8 @@ export const profile = {
   cv: '/Karna-Manasvi-CV.pdf',
   email: 'karnamanasvi@gmail.com',
   phone: '+91 83283 63469',
-  github: 'https://github.com/manasvi238',
-  githubName: 'manasvi238',
+  github: 'https://github.com/Karnamanasvi',
+  githubName: 'Karnamanasvi',
   linkedin: 'https://linkedin.com/in/manasvi-karna/',
   linkedinName: 'manasvi-karna',
 }
